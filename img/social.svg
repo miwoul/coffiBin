@@ -1,0 +1,29 @@
+<svg width="152" height="75" viewBox="0 0 152 75" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect x="42" y="1" width="11" height="13" fill="url(#pattern0_102_189)"/>
+<rect x="63" y="1.5" width="2" height="12" fill="url(#pattern1_102_189)"/>
+<g clip-path="url(#clip0_102_189)">
+<rect x="75" width="15" height="15" fill="url(#pattern2_102_189)"/>
+<rect x="95" width="15" height="15" fill="url(#pattern3_102_189)"/>
+</g>
+<defs>
+<pattern id="pattern0_102_189" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_102_189" transform="scale(0.0909091 0.0769231)"/>
+</pattern>
+<pattern id="pattern1_102_189" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image1_102_189" transform="scale(0.5 0.0833333)"/>
+</pattern>
+<pattern id="pattern2_102_189" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image2_102_189" transform="scale(0.0666667)"/>
+</pattern>
+<pattern id="pattern3_102_189" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image3_102_189" transform="scale(0.0666667)"/>
+</pattern>
+<clipPath id="clip0_102_189">
+<rect width="35" height="15" fill="white" transform="translate(75)"/>
+</clipPath>
+<image id="image0_102_189" width="11" height="13" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAANCAYAAAB/9ZQ7AAAALklEQVR4AeyQwQkAAAgCw9FbuQGKHkIPWyASRFBfh3BL2oS4dULsa/XnieY8jQIAAP//ing1iQAAAAZJREFUAwB8jQ7T/z9SeQAAAABJRU5ErkJggg=="/>
+<image id="image1_102_189" width="2" height="12" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAIAAAAMCAIAAADH3vsDAAAAIklEQVR4AaTFsQ0AAAgCQcP+w1JR8iau4DUn20nUFtCcZwsAAP//234+VAAAAAZJREFUAwCFiQvCFJ93PwAAAABJRU5ErkJggg=="/>
+<image id="image2_102_189" width="15" height="15" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAABDElEQVR4AZSRTWoCQRSEq1+WIRBI9ADJAbJIyCJ3yN4keJTAxBwlEFzrIQTRhQdwqzAoCOpGsJ9VAy1ulOmhi55X76t+82M4ubyAbX7wsemgt+6gpJwqVctX/wTHMbwq8LA2DD3g34F3Qg1Kq6FavvriZEpVePWLxyvDIADPMs9JfXHixZjzUS2iy6JJ1VlN8VVua2iFgJc6qcSIV46HoJ3MnD0CbeN7ZE1NA5h70ge7T0bmfqfwIjOU8KU5MEpVzs7cxDj6LyeUWOXsmv/YPW+6eOUsFIjR0OKJJVVnleKV43Tg9hvTfcCbA+NLafXFiRdXhXUj4ybiNTg+A9CnN6N21Fw19aW+OHrVOgAAAP//v1wQSwAAAAZJREFUAwA0oFwyzooaIAAAAABJRU5ErkJggg=="/>
+<image id="image3_102_189" width="15" height="15" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAA9UlEQVR4AZSTOwrCQBiEk80Fkvg4gB7AQrHwDvY+8HSCWOshBNHCA9gqiCaphRjns9C/CbIhQ/af+SZZWOICc1VV5bIsm0ob6SZVEk/mKbnBg2+5KIqOwL3ClTSWWhI3T+YVORwm+pRldMuy3IVh2MesEzkcPIxjKzLWCtoY/wQHT8/leT6RMfhXsjk8Pba9sIHHekHZ66vm5T3KTWP4LBuU7z4Nwz4oH4zhszxRXvo0DLt0SZKsdWZeX4en53RmryiKJjJu5q21Szh4emw7iOP4LGOk4FjbUkAOB6/x92NgpGk6lDmTttJFekpXiXlODqf5c78BAAD//3/LT/oAAAAGSURBVAMAW+B7fnj6z2sAAAAASUVORK5CYII="/>
+</defs>
+</svg>
